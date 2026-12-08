@@ -1,0 +1,5 @@
+Answer using only these two Excel files:
+kg-a\countries.xlsx and kg-b\nobel.xlsx.
+Do not use any graphify-out folder.
+Question: Which Nobel laureates since 2000 are credited to Israel
+(name, category, year), and what are Israel's population and capital?

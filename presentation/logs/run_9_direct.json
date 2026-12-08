@@ -1,0 +1,9 @@
+{
+  "name": "9_direct",
+  "before": 34219,
+  "after": 36719,
+  "diff": 2500,
+  "requests": 5,
+  "cost_usd": 0.082424,
+  "answer": "The ranking is led by small territories, so it reflects how few people live there more than anything else:\n\n| # | Country | Laureates | Population | Laureates per million |\n|---|---|---|---|---|\n| 1 | Faroe Islands | 1 | 55,616 | **17.98** |\n| 2 | Saint Lucia | 2 | 184,100 | **10.86** |\n| 3 | Iceland | 3 | 397,710 | **7.54** |\n| 4 | Sweden | 34 | 10,623,148 | **3.20** |\n| 5 | Switzerland | 27 | 9,175,991 | **2.94** |\n\n**How I got these:** I divided the all-time count per country in `nobel.xlsx` (sheet ByCountry) by the population in `countries.xlsx` (sheet Population), then multiplied by 1,000,000. Each country name matched directly between the two files.\n\n**Things to know:**\n- **Small populations:** In the top three, one or two laureates are enough to give a very high rate.\n- **Faroe Islands:** It's a self-governing territory of Denmark, not a sovereign country. Without it, Luxembourg (2.89) comes in at #5.\n- **Missing countries:** Tibet and Yugoslavia (1 laureate each) don't appear in the population sheet, so they were left out.\n- **Not the same moment in time:** Laureate counts are all-time totals, but the populations are recent figures dated 2023–2026."
+}

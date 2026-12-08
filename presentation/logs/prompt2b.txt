@@ -1,0 +1,7 @@
+Answer using only the two knowledge graphs.
+Run these two commands:
+graphify query "Nobel laureates by country" --budget 4000 --graph kg-b\graphify-out\graph.json
+graphify query "population by country" --budget 4000 --graph kg-a\graphify-out\graph.json
+Do not open the .xlsx files.
+Question: Which 5 countries have the most Nobel laureates
+per million inhabitants? Show the 5 numbers.

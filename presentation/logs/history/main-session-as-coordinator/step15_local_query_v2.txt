@@ -1,0 +1,4 @@
+Graph: graphify-out/graph.json (434 nodes) | Traversal: BFS depth=2 | Start: ['Source for Laureates: https://en.wikipedia.org/wiki/List_of_Nobel_laureates_by_country (per-country lists, years 2000-2026; a laureate credited to two countries has one row per country) (retrieved 2026-12-08)', 'build_nobel.py', 'Build nobel.xlsx from English Wikipedia. Country names match…', 'Christopher A. Pissarides (Economic Sciences 2010)', 'Austria: 25 Nobel laureates (all years)', 'Sheet: Laureates'] | 407 nodes found
+
+[!] TRUNCATED: showing 32 of 407 nodes (~1500-token budget). The answer may be among the 375 cut nodes — raise the token budget to 17755 to get all 407 (CLI: --budget 17755, MCP: token_budget=17755). To narrow the result, lower the traversal depth or get_node for a specific symbol.
+

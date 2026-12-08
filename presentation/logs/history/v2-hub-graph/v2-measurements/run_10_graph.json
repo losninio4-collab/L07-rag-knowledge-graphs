@@ -1,0 +1,9 @@
+{
+  "name": "10_graph",
+  "before": 34263,
+  "after": 41537,
+  "diff": 7274,
+  "requests": 4,
+  "cost_usd": 0.11860380000000001,
+  "answer": "Here are the top 5, worked out only from the two knowledge graphs. Laureate counts come from kg-b and populations from kg-a.\n\n| # | Country | Laureates (kg-b) | Population (kg-a) | **Laureates per million** |\n|---|---|---|---|---|\n| 1 | Iceland | 3 | 397,710 | **7.54** |\n| 2 | Sweden | 34 | 10,623,148 | **3.20** |\n| 3 | Switzerland | 27 | 9,175,991 | **2.94** |\n| 4 | Luxembourg | 2 | 690,959 | **2.89** |\n| 5 | Austria | 25 | 9,228,795 | **2.71** |\n\nThe next five are Norway (2.48), Denmark (2.32), the United Kingdom (2.06), Ireland (1.99) and Hungary (1.69).\n\n- **Truncated output:** with the default settings, both queries cut off most of their results. I re-ran them with the full budget (`--budget`) so all 58 countries in the Nobel graph and all 239 in the population graph were included. All 58 Nobel countries matched a country name in the population graph.\n- **Tiny populations:** Iceland's and Luxembourg's ranks rest on only 2–3 laureates each, so one more or one fewer would move them a lot. kg-b says Iceland has 3. From general knowledge I'd expect 1 (Halldór Laxness), which would drop Iceland to about 2.5 per million, just behind Austria. I've kept the graph's number as you asked."
+}

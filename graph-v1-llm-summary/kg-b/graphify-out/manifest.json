@@ -1,0 +1,20 @@
+{
+  "build_nobel.py": {
+    "mtime": 1796747966.8009343,
+    "seen": 1796748275.8105013,
+    "ast_hash": "487493885d818eb01e8f98155951e28f",
+    "semantic_hash": "487493885d818eb01e8f98155951e28f"
+  },
+  "graphify_build_log.json": {
+    "mtime": 1796748062.3108435,
+    "seen": 1796748275.8105013,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "graphify-out/converted/nobel_622da880.md": {
+    "mtime": 1796748088.1382244,
+    "seen": 1796748275.8105013,
+    "ast_hash": "8fc954553005f364f26c54ba86f62801",
+    "semantic_hash": "8fc954553005f364f26c54ba86f62801"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-08T16:44:35.813533+00:00",
+      "input_tokens": 60991,
+      "output_tokens": 0,
+      "files": 3
+    },
+    {
+      "date": "2026-12-08T16:56:29.123122+00:00",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "files": 5,
+      "method": "row-level inline extraction (no LLM)"
+    },
+    {
+      "date": "2026-12-08T16:56:45.603727+00:00",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "files": 2,
+      "method": "row-level inline extraction (no LLM)"
+    },
+    {
+      "date": "2026-12-08T17:15:31.993774+00:00",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "files": 3,
+      "method": "row-level inline extraction (no LLM)"
+    }
+  ],
+  "total_input_tokens": 60991,
+  "total_output_tokens": 0
+}

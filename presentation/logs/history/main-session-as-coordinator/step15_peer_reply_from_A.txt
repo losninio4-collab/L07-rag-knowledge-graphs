@@ -1,0 +1,25 @@
+United States | 341,784,857 | 1 Jul 2025 | node country_united_states, countries_22812207.md:L8
+United Kingdom | 69,487,000 | 30 Jun 2025 | node country_united_kingdom, countries_22812207.md:L27
+Germany | 83,298,787 | 30 Jun 2026 | node country_germany, countries_22812207.md:L24
+France | 69,081,996 | 1 Jan 2026 | node country_france, countries_22812207.md:L28
+Sweden | 10,623,148 | 31 Oct 2026 | node country_sweden, countries_22812207.md:L95
+Japan | 122,430,000 | 1 Nov 2026 | node country_japan, countries_22812207.md:L16
+Canada | 41,798,407 | 1 Jul 2026 | node country_canada, countries_22812207.md:L42
+Russia | 146,028,325 | 1 Jan 2025 | node country_russia, countries_22812207.md:L14
+Switzerland | 9,175,991 | 30 Sep 2026 | node country_switzerland, countries_22812207.md:L105
+Austria | 9,228,795 | 1 Oct 2026 | node country_austria, countries_22812207.md:L104
+Netherlands | 18,192,693 | 30 Sep 2026 | node country_netherlands, countries_22812207.md:L77
+Italy | 58,946,570 | 31 Aug 2026 | node country_italy, countries_22812207.md:L30
+Poland | 37,212,000 | 30 Sep 2026 | node country_poland, countries_22812207.md:L46
+Hungary | 9,488,428 | 1 Jan 2026 | node country_hungary, countries_22812207.md:L101
+Australia | 27,921,150 | 31 Mar 2026 | node country_australia, countries_22812207.md:L59
+Norway | 5,646,598 | 30 Oct 2026 | node country_norway, countries_22812207.md:L124
+Denmark | 6,044,001 | 1 Oct 2026 | node country_denmark, countries_22812207.md:L120
+Israel | 10,310,300 | 31 Oct 2026 | node country_israel, countries_22812207.md:L97
+India | 1,429,404,000 | 1 Jul 2026 | node country_india, countries_22812207.md:L6
+South Africa | 63,522,380 | 30 Jun 2026 | node country_south_africa, countries_22812207.md:L29
+Belgium | 11,956,868 | 1 Oct 2026 | node country_belgium, countries_22812207.md:L87
+Ireland | 5,525,600 | 1 Apr 2026 | node country_ireland, countries_22812207.md:L126
+Spain | 49,935,642 | 1 Oct 2026 | node country_spain, countries_22812207.md:L36
+Ukraine | 28,500,000 | 1 Jul 2026 | node country_ukraine, countries_22812207.md:L58
+Belarus | 9,056,080 | 1 Jan 2026 | node country_belarus, countries_22812207.md:L106

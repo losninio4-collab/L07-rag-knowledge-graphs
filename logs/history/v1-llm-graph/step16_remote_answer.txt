@@ -1,0 +1,17 @@
+None of the five countries is in the graph, so it gives no population figure for any of them.
+
+| Country | Population | Source node |
+|---|---|---|
+| United States | — | not in graph |
+| United Kingdom | — | not in graph |
+| Germany | — | not in graph |
+| France | — | not in graph |
+| Japan | — | not in graph |
+
+I searched every node, edge and hyperedge in `graphify-out/graph.json` for these names, and none of them appear anywhere. The graph has 43 nodes, and it summarises the countries workbook at a high level instead of storing one node per country. The only country nodes that carry a population number are:
+- `graphify_out_converted_countries_22812207_india`: "India (most populous, 1,429,404,000)"
+- `graphify_out_converted_countries_22812207_pitcairn_islands`: "Pitcairn Islands (least populous, 35)"
+
+There is also a `China` node, but it has no number on it.
+
+The node `population_sheet` ("Population Sheet (Country, Population, Date)") shows the full table exists in the source workbook, but the rows weren't brought into the graph. As you asked, I didn't open the .xlsx and didn't use my own knowledge.

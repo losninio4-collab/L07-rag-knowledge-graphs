@@ -1,0 +1,7 @@
+Answer using only the two knowledge graphs.
+Run these two commands:
+graphify explain "Israel" --graph kg-b\graphify-out\graph.json
+graphify explain "Israel" --graph kg-a\graphify-out\graph.json
+Do not open the .xlsx files.
+Question: Which Nobel laureates since 2000 are credited to Israel
+(name, category, year), and what are Israel's population and capital?

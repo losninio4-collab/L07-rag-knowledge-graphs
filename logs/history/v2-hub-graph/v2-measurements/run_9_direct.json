@@ -1,0 +1,9 @@
+{
+  "name": "9_direct",
+  "before": 34219,
+  "after": 36747,
+  "diff": 2528,
+  "requests": 5,
+  "cost_usd": 0.0803132,
+  "answer": "Top 5 countries by Nobel laureates per million inhabitants:\n\n| # | Country | Laureates | Population | Laureates per million |\n|---|---|---|---|---|\n| 1 | Faroe Islands | 1 | 55,616 | **17.98** |\n| 2 | Saint Lucia | 2 | 184,100 | **10.86** |\n| 3 | Iceland | 3 | 397,710 | **7.54** |\n| 4 | Sweden | 34 | 10,623,148 | **3.20** |\n| 5 | Switzerland | 27 | 9,175,991 | **2.94** |\n\n**How I got these numbers:**\n- The laureate counts are all-time totals from the `ByCountry` sheet in `nobel.xlsx`. Populations come from the `Population` sheet in `countries.xlsx`. I matched the two by country name.\n- Tibet and Yugoslavia (1 laureate each) couldn't be included because neither has a population figure in `countries.xlsx`.\n- The top 3 are very small places, so a single laureate moves their rate a lot. Among larger countries, Sweden and Switzerland lead, followed by Luxembourg (2.89) and Austria (2.71)."
+}

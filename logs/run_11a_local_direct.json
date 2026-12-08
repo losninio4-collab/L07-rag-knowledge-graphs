@@ -1,0 +1,9 @@
+{
+  "name": "11a_local_direct",
+  "before": 34224,
+  "after": 36644,
+  "diff": 2420,
+  "requests": 5,
+  "cost_usd": 0.0838716,
+  "answer": "The two files give the following answer.\n\n**Nobel laureates credited to Israel, 2000–2026** (from `kg-b/nobel.xlsx`, Laureates sheet)\n\n| Name | Category | Year |\n|---|---|---|\n| Daniel Kahneman | Economics | 2002 |\n| Aaron Ciechanover | Chemistry | 2004 |\n| Avram Hershko | Chemistry | 2004 |\n| Robert Aumann | Economics | 2005 |\n| Ada Yonath | Chemistry | 2009 |\n| Dan Shechtman | Chemistry | 2011 |\n| Arieh Warshel | Chemistry | 2013 |\n| Michael Levitt | Chemistry | 2013 |\n| Joshua Angrist | Economics | 2021 |\n| Joel Mokyr | Economics | 2025 |\n\nThat makes 10 laureates: 6 in Chemistry and 4 in Economics. The file credits a laureate to more than one country when they hold more than one, so some of these people are also listed under other countries (for example, the United States). The ByCountry sheet gives Israel 14 laureates in total, but that count covers all years, not just since 2000.\n\n**Israel** (from `kg-a/countries.xlsx`)\n- **Population:** 10,310,300 (as of 31 Oct 2026, Population sheet)\n- **Capital:** Jerusalem (Info sheet). Jerusalem's status as capital is disputed internationally, but the file simply lists it as the capital."
+}

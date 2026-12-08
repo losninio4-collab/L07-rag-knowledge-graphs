@@ -1,0 +1,2 @@
+Q (step 12): How many sheets and rows does countries.xlsx have? Which folder are you running in?
+A (kg-a-session): countries.xlsx has 4 sheets: Population 240 rows, Area 274, Info 256, Sources 4 (counts include the header row). Folder: C:\Users\Elnin\AI-Course\L07\kg-a. Read-only via uv run; no files changed.

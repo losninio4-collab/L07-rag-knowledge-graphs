@@ -1,0 +1,9 @@
+{
+  "name": "11b_local_graph",
+  "before": 34264,
+  "after": 35379,
+  "diff": 1115,
+  "requests": 2,
+  "cost_usd": 0.037040800000000006,
+  "answer": "I used only the output of the two `graphify explain` commands.\n\n**Nobel laureates credited to Israel since 2000 (from kg-b, the Nobel graph)**\n\n| Laureate | Category | Year |\n|---|---|---|\n| Daniel Kahneman | Economic Sciences | 2002 |\n| Aaron Ciechanover | Chemistry | 2004 |\n| Avram Hershko | Chemistry | 2004 |\n| Robert Aumann | Economic Sciences | 2005 |\n| Ada Yonath | Chemistry | 2009 |\n| Dan Shechtman | Chemistry | 2011 |\n| Arieh Warshel | Chemistry | 2013 |\n| Michael Levitt | Chemistry | 2013 |\n| Joshua Angrist | Economic Sciences | 2021 |\n| Joel Mokyr | Economic Sciences | 2025 |\n\nThat makes 10 laureates: 6 in Chemistry and 4 in Economic Sciences. The Israel node's label says 14 laureates across all years, but only these 10 are linked to it. The graph doesn't show the other 4, so they're presumably from before 2000.\n\n**Population and capital (from kg-a, the countries graph)**\n- **Population:** 10,310,300 (as of 31 Oct 2026)\n- **Capital:** Jerusalem\n\nThe same node also gives an area of 21,937 km² and places Israel in Asia."
+}

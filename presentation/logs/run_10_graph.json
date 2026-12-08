@@ -1,0 +1,9 @@
+{
+  "name": "10_graph",
+  "before": 34263,
+  "after": 40891,
+  "diff": 6628,
+  "requests": 4,
+  "cost_usd": 0.1220562,
+  "answer": "Saint Lucia has the most Nobel laureates per million inhabitants among sovereign states. Counting dependencies, the Faroe Islands comes first.\n\n| # | Country | Laureates | Population | Per million |\n|---|---|---|---|---|\n| 1 | Faroe Islands* | 1 | 55,616 | **17.98** |\n| 2 | Saint Lucia | 2 | 184,100 | **10.86** |\n| 3 | Iceland | 3 | 397,710 | **7.54** |\n| 4 | Sweden | 34 | 10,623,148 | **3.20** |\n| 5 | Switzerland | 27 | 9,175,991 | **2.94** |\n\n\\*The Faroe Islands belongs to Denmark, so it isn't a sovereign country. Without it, Luxembourg is 5th with **2.89** (2 laureates, 690,959 people). Austria (2.71) and Norway (2.48) come next.\n\nHow I got the numbers:\n- **Laureates:** the all-time count per country from kg-b's \"ByCountry\" sheet (taken from Wikipedia's List of Nobel laureates by country). Laureates credited to two countries count for both.\n- **Population:** the latest figure for each country from kg-a's \"Population\" sheet.\n- **Query cap:** the `graphify query` output was cut off at its token limit and only returned some countries. To get every country, I read the country entries straight from the two `graph.json` files and matched them by name. I didn't open the .xlsx files.\n- **Unmatched:** 81 of the 83 laureate countries matched a population entry. Tibet and Yugoslavia had none, so they're left out.\n- **Small countries:** countries with tiny populations rank high from just one to three laureates, so the top two places rest on very few people."
+}

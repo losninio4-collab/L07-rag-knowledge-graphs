@@ -1,0 +1,9 @@
+{
+  "name": "11b_local_graph",
+  "before": 34264,
+  "after": 35506,
+  "diff": 1242,
+  "requests": 2,
+  "cost_usd": 0.1710524,
+  "answer": "**Nobel laureates credited to Israel since 2000** (from kg-b, 10 laureates):\n\n| Year | Name | Category |\n|---|---|---|\n| 2002 | Daniel Kahneman | Economic Sciences |\n| 2004 | Aaron Ciechanover | Chemistry |\n| 2004 | Avram Hershko | Chemistry |\n| 2005 | Robert Aumann | Economic Sciences |\n| 2009 | Ada Yonath | Chemistry |\n| 2011 | Dan Shechtman | Chemistry |\n| 2013 | Arieh Warshel | Chemistry |\n| 2013 | Michael Levitt | Chemistry |\n| 2021 | Joshua Angrist | Economic Sciences |\n| 2025 | Joel Mokyr | Economic Sciences |\n\nThat's 6 in Chemistry and 4 in Economic Sciences. The Israel node says there are 14 laureates across all years, but it only links to these 10, and all of them are from 2000 or later. The graph doesn't name the other 4, so it can't confirm whether any of them also fall after 2000.\n\n**Israel's population and capital** (from kg-a):\n- **Population:** 10,310,300 (as of 31 Oct 2026)\n- **Capital:** Jerusalem"
+}

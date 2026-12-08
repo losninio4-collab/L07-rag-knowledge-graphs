@@ -1,0 +1,9 @@
+{
+  "name": "10_graph",
+  "before": 34263,
+  "after": 44973,
+  "diff": 10710,
+  "requests": 2,
+  "cost_usd": 0.2665982,
+  "answer": "**I can't answer this from the two knowledge graphs alone.** Neither graph stores the numbers needed for even one of the five ratios.\n\n**Nobel graph (kg-b):** only five countries have laureate counts as nodes.\n\n| Country | Laureates |\n|---|---|\n| United States | 426 |\n| United Kingdom | 143 |\n| Germany | 116 |\n| France | 78 |\n| Japan | 34 |\n\nThe full per-country list is in the ByCountry sheet of `nobel.xlsx`, but the graph only points to it. Those rows were not turned into nodes.\n\n**Population graph (kg-a):** only one population figure is stored: India, 1,429,404,000. China is a node but has no number, and none of the five countries above has a population value.\n\n**Why this blocks the answer:**\n- Not one country has both a laureate count and a population in the graphs, so I can't calculate any per-million figure.\n- A per-capita ranking would probably be led by small countries such as Sweden or Switzerland. Those aren't in the Nobel graph at all, so even with populations for the top five by total count, the list would likely be wrong.\n\nFilling the gaps from my own knowledge would break your \"graphs only\" rule, so I haven't made up any numbers.\n\n**To get the answer, you could either:**\n1. Rebuild both graphs with each sheet row as its own node (laureate count per country, population per country), then query again.\n2. Allow me to read the ByCountry and Population sheets directly, and I'll calculate the top 5 per million."
+}

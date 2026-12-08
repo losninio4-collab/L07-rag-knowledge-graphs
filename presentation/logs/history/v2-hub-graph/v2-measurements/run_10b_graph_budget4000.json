@@ -1,0 +1,9 @@
+{
+  "name": "10b_graph_budget4000",
+  "before": 34277,
+  "after": 48213,
+  "diff": 13936,
+  "requests": 6,
+  "cost_usd": 0.34812180000000004,
+  "answer": "## Top 5 countries by Nobel laureates per million inhabitants\n\n| # | Country | Laureates | Population | Per million |\n|---|---|---|---|---|\n| 1 | Faroe Islands | 1 | 55,616 | **17.98** |\n| 2 | Saint Lucia | 2 | 184,100 | **10.86** |\n| 3 | Iceland | 3 | 397,710 | **7.54** |\n| 4 | Sweden | 34 | 10,623,148 | **3.20** |\n| 5 | Switzerland | 27 | 9,175,991 | **2.94** |\n\nNext come Luxembourg (2.90), Austria (2.71) and Norway (2.48).\n\n**How I got these numbers:**\n- Laureate counts are the all-years totals per country from kg-b. Population figures come from kg-a. I didn't open any .xlsx files.\n- Both queries got cut off at `--budget 4000`, so I ran them again with bigger budgets. The Nobel query still left out 25 of the 83 countries, including the Faroe Islands and Saint Lucia. I took the full country list straight from `kg-b/graphify-out/graph.json` instead.\n- If you only count sovereign states, the Faroe Islands drops out (it's a territory of Denmark). Luxembourg then moves into 5th place with 2.90.\n- Two entries have no population in kg-a and were left out: Tibet (1 laureate) and Yugoslavia (1 laureate)."
+}
